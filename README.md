@@ -2,67 +2,79 @@
 
 ### AI Engineer | Software Engineer | Building Intelligent Systems
 
-I'm a Computer Science graduate with a master's degree from Adelphi University, passionate about building intelligent applications that solve real-world problems.
+I'm a Computer Science graduate with a master's degree from Adelphi University, passionate about building intelligent systems that combine artificial intelligence, software engineering, and real-world problem-solving.
 
-My interests lie at the intersection of **Artificial Intelligence, Machine Learning, Software Engineering, and AI Security**.
+My interests span Reinforcement Learning, Applied Machine Learning, AI Security, Generative AI, and interactive software development.
 
-I enjoy taking ideas from concept to working prototypes, experimenting with new technologies, and understanding the engineering behind AI systems.
+I enjoy transforming ideas into working applications, experimenting with intelligent systems, and understanding the engineering behind them.
 
-### 🧠 What I'm Exploring
+## 🚀 Featured Projects
 
-- **AI & Machine Learning:** Building and evaluating intelligent applications using Python and ML frameworks.
-- **Generative AI:** Exploring LLM integration, AI-powered workflows, and practical automation.
-- **AI Security:** Designing approaches to protect sensitive information in AI applications.
-- **Geospatial AI:** Exploring satellite imagery, remote sensing, and environmental change modeling.
-- **Software Engineering:** Developing applications, APIs, and interactive web interfaces.
+### PROJECT SENTINEL — Reinforcement Learning & 3D Combat Simulation
 
-### 🛠️ Technical Skills
+An experimental 3D combat environment exploring intelligent agent behavior through reinforcement learning.
 
-**Languages:** Python, Java, C#, SQL, JavaScript
+- Trained a PPO agent using a custom Gymnasium environment with 15 observation features and five discrete actions.
+- Integrated trained model inference through FastAPI with an interactive Three.js environment.
+- Evaluated learned policies against rule-based strategies across 500 simulated battles per policy.
+- Implemented tactical retreat behavior, threat awareness, and combat telemetry.
 
-**AI & Data:** Machine Learning, scikit-learn, NumPy, Pandas, NLP
+**Tech Stack:** Python, PyTorch, Stable-Baselines3, Gymnasium, FastAPI, React, Three.js
 
-**Development:** Streamlit, React, Flask, REST APIs, Git
+[View Repository](https://github.com/neelima2899/project-sentinel) | Active Development
 
-**Cloud & Tools:** AWS, Docker, GitHub, VS Code
+### JOVIAN — Interactive 3D Developer Portfolio
 
- Projects
+A cosmic-themed interactive portfolio inspired by Jupiter and Ganymede, combining creative design, immersive web experiences, and software engineering.
 
-**HireMe AI — AI-Powered Career Analysis**
+**Tech Stack:** JavaScript, Three.js, HTML, CSS
 
-A Streamlit application exploring resume-to-job matching, skill-gap analysis, and AI-generated improvement recommendations.
+[Explore Portfolio](https://neelima2899.github.io/jovian-portfolio/)
 
-**Earth 2050 — Geospatial AI (In Development)**
+### HireMe AI — AI-Powered Career Analysis
 
-Exploring satellite imagery and machine learning to analyze historical coastal changes and model possible future environmental scenarios.
+An intelligent career analysis application exploring resume-to-job matching, skill-gap identification, and personalized improvement recommendations.
 
-### 🎯 Currently Focused On
+**Tech Stack:** Python, Streamlit, NLP, Generative AI
 
-- Strengthening my AI engineering and machine learning expertise.
-- Building reliable, practical AI-powered applications.
-- Learning model evaluation, deployment, and production engineering.
+### Earth 2050 — Geospatial AI
+
+An ongoing exploration of satellite imagery, environmental change, urban expansion, and future coastal evolution using geospatial data and machine learning.
+
+**Focus:** Remote Sensing, Geospatial Analysis, Environmental Modeling
+
+## 🛠️ Technical Skills
+
+**Programming Languages:** Python, Java, C#, SQL, JavaScript
+
+**Artificial Intelligence & Machine Learning:** PyTorch, scikit-learn, Reinforcement Learning, PPO, NLP, NumPy, Pandas, Gymnasium, Stable-Baselines3
+
+**Software Engineering:** React, Three.js, FastAPI, Flask, Streamlit, REST APIs
+
+**Cloud & Developer Tools:** AWS, Docker, Git, GitHub, VS Code
+
+## 🧠 Areas of Interest
+
+- Reinforcement Learning and Intelligent Agents
+- Applied Machine Learning
+- AI Security and Responsible AI
+- Generative AI and LLM Applications
+- Geospatial Intelligence
+- Software Architecture and System Design
+- Interactive 3D Experiences
+
+## 🎯 Currently Focused On
+
+- Building and evaluating intelligent autonomous agents.
+- Developing reliable AI-powered applications.
+- Strengthening software architecture and deployment skills.
 - Contributing to meaningful open-source projects.
+- Exploring research-driven engineering solutions.
 
-### 🤝 Let's Connect
+## 🤝 Let's Connect
 
-I'm interested in AI engineering, applied machine learning, software development, and collaborative open-source projects.
+I'm open to opportunities in AI Engineering, Machine Learning, Software Engineering, and collaborative research projects.
 
-[Explore my GitHub repositories](https://github.com/neelima2899)
+[GitHub](https://github.com/neelima2899) | [Portfolio](https://neelima2899.github.io/jovian-portfolio/)
 
-Building, learning, and improving — one project at a time.
-
-
-<!--
-**neelima2899/neelima2899** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Driven by curiosity. Grounded in engineering. Building with purpose.*
