@@ -10,6 +10,18 @@ I enjoy transforming ideas into working applications, experimenting with intelli
 
 ## 🚀 Featured Projects
 
+### 🌶️🍄 MushiCapsi: Umami & Flame (Two-Player Co-op Platformer)
+A cozy two-player puzzle platformer about a bell pepper and a mushroom who can't make it alone. Built from scratch with no game engine.
+
+- Designed a **hot vs. cool co-op mechanic**: Caps burns vines but overheats; Mush grows bounce caps but needs Caps' warmth to regrow spores. Players must stay close to keep the balance.
+- Wrote a **fixed-timestep physics engine** (60 Hz) with tile-based AABB collision.
+- Created all visuals in code: parallax night sky, procedural terrain, spreading fire, **dynamic lighting** (light masks + additive glow) and a particle system.
+- Optimized rendering with **pre-rendered offscreen layers** and resolution scaling for sharp full-screen play.
+
+**Tech Stack:** JavaScript, HTML5 Canvas
+[▶️ Play in Browser](https://neelima2899.github.io/mushicapsi/) | [View Repository](https://github.com/neelima2899/mushicapsi)
+
+
 ### PROJECT SENTINEL — Reinforcement Learning & 3D Combat Simulation
 
 An experimental 3D combat environment exploring intelligent agent behavior through reinforcement learning.
